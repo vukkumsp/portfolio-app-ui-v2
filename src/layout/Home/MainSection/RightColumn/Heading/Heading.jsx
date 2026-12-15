@@ -4,7 +4,7 @@ import './Heading.css';
 function Heading() {
     const [content, setContent] = useState({
         name: 'Sai Prakash',
-        role: 'Full Stack Developer',
+        role: 'Senior Full Stack Engineer',
         location: {
             city: 'Hyderabad',
             country: 'India',
@@ -33,7 +33,7 @@ function Heading() {
             <span className='name'>{content.name || 'Sai Prakash'}</span>
         </div>
         <div>
-            <span className="job-role">{content.role || 'Full Stack Developer'}</span>
+            <span className="job-role">{content.role || 'Senior Full Stack Engineer'}</span>
             
         </div>
     </div>

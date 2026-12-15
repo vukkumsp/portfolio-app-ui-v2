@@ -8,7 +8,7 @@ import './Home.css';
 function Home(){
     const [content, setContent] = useState({
         name: 'Sai Prakash',
-        role: 'Full Stack Developer',
+        role: 'Senior Full Stack Engineer',
         location: {
             city: 'Hyderabad',
             country: 'India',
