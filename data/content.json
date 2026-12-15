@@ -1,12 +1,12 @@
 {
     "name": "Vukkum Sai Prakash",
-    "role": "Senior Backend Engineer",
+    "role": "Senior Full Stack Engineer",
     "location": {
         "city": "Hyderabad",
         "country": "India",
         "link": "https://maps.app.goo.gl/VKBytf8V1HwqxLGa9"
     },
-    "professionalSummary": "Java Backend Engineer with 7.8 years of experience in designing scalable microservices. Skilled in Java, Spring Boot and AWS with a strong track record of delivering production-grade solutions across insurance and healthcare domains.",
+    "professionalSummary": "Senior Full Stack Engineer with 7.8 years of experience in designing scalable microservices. Skilled in Java, Spring Boot and AWS with a strong track record of delivering production-grade solutions across insurance and healthcare domains.",
     "skills": [
         {
             "value": "Java 21",
@@ -18,6 +18,18 @@
             "value": "Spring 4.x",
             "iconFile": "spring.png",
             "link": "https://spring.io/projects/spring-framework",
+            "present": true
+        },
+        {
+            "value": "Angular 21",
+            "iconFile": "angular.png",
+            "link": "https://angular.io/",
+            "present": true
+        },
+        {
+            "value": "AWS",
+            "iconFile": "aws.png",
+            "link": "https://aws.amazon.com/",
             "present": true
         },
         {
@@ -48,12 +60,6 @@
             "value": "Typescript",
             "iconFile": "typescript.png",
             "link": "https://www.typescriptlang.org/",
-            "present": false
-        },
-        {
-            "value": "Angular 21",
-            "iconFile": "angular.png",
-            "link": "https://angular.io/",
             "present": false
         },
         {
@@ -96,12 +102,6 @@
             "value": "Kubernetes",
             "iconFile": "kubernetes.png",
             "link": "https://kubernetes.io/",
-            "present": true
-        },
-        {
-            "value": "AWS",
-            "iconFile": "aws.png",
-            "link": "https://aws.amazon.com/",
             "present": true
         },
         {
